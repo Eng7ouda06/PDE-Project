@@ -1,3 +1,6 @@
 numpy
 matplotlib
 pillow
+numpy
+matplotlib
+pillow
